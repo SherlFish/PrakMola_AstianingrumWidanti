@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(flutter analyze 2>&1)",
+      "PowerShell(flutter test 2>&1)"
+    ]
+  }
+}
